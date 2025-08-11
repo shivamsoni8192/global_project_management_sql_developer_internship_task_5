@@ -69,3 +69,5 @@ Internship Provider: Elevate Labs (under Ministry of MSME)
 Task: Task 5 – Joins & Subqueries
 
 Domain: Global Project Management
+
+link - https://github.com/shivamsoni8192/global_project_management_sql_developer_internship_task_5
